@@ -45,7 +45,7 @@ title: "学生募集"
 ここでは、高性能な検索モデルやこれまでの検索モデルが検索できない情報を検索可能な検索技術について研究しています。
 たとえば、以下のようなテーマを行なっています。
 
-- [モデルマージによる高性能なドメイン特化型検索モデルの構築](/research/2025/model-merging-adhoc/)
+- [モデルマージによる高性能なドメイン特化型検索モデルの構築](/research/2026/model-merging-multi-domain-dense-retrieval/)
 - [アドホック検索における破滅的忘却の抑制](/research/2026/model-merging-catastrophic-forgetting/)
 - [具体性を考慮した密検索モデルの構築](/research/2025/llm-query-rewriting-reviews/)
 - AIによる自律的な検索アーキテクチャの設計
